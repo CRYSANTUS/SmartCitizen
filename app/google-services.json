@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1032225066391",
+    "project_id": "smartcitizenuas-81ae1",
+    "storage_bucket": "smartcitizenuas-81ae1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032225066391:android:767ebccf1ebceb5e4bc8d2",
+        "android_client_info": {
+          "package_name": "com.crysantus.smartcitizen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoXJkZLV7LaWZ8cQcfHiXMtWL9a6XHg1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
